@@ -1,3 +1,4 @@
+"use client"
 import {
   SidebarContent,
   SidebarProvider,
@@ -14,8 +15,8 @@ import TabDemo from "@/components/tab-demo"
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen">
-      <SidebarProvider>
+    <div>
+      <SidebarProvider className="overflow-y-hidden">
         <Sidebar collapsible="icon" className="overflow-y-hidden">
           <SidebarHeader className="flex-row">
             <SidebarTrigger />
@@ -25,14 +26,14 @@ export default function Home() {
           <SidebarFooter>
             <SidebarMenu>
               <SidebarMenuItem>
-                <SidebarMenuButton>Sdfsdf</SidebarMenuButton>
+                <SidebarMenuButton>Button</SidebarMenuButton>
               </SidebarMenuItem>
             </SidebarMenu>
           </SidebarFooter>
         </Sidebar>
       </SidebarProvider>
-      <main className="flex flex-col gap-[32px] row-start-2 items-center justify-center w-full p-4">
-        <TabDemo></TabDemo>
+      <main className="flex-1">
+        adfasfas
       </main>
     </div>
   )

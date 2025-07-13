@@ -1,4 +1,4 @@
-"use client"
+
 import {
   SidebarContent,
   SidebarProvider,
@@ -23,7 +23,9 @@ export default function Home() {
               <SidebarTrigger />
               <span className="text-base font-bold text-nowrap">Test App</span>
             </SidebarHeader>
-            <SidebarContent></SidebarContent>
+            <SidebarContent>
+              Hello
+            </SidebarContent>
             <SidebarFooter>
               <SidebarMenu>
                 <SidebarMenuItem>
@@ -32,8 +34,8 @@ export default function Home() {
               </SidebarMenu>
             </SidebarFooter>
           </Sidebar>
-          <main className="flex-1 m-4">
-            <TabDemo></TabDemo>
+          <main className="flex-1">
+            <TabDemo/>
           </main>
         </AppSidebarClient>
       </SidebarProvider>

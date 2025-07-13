@@ -31,10 +31,11 @@ export default function Home() {
             </SidebarMenu>
           </SidebarFooter>
         </Sidebar>
-      </SidebarProvider>
-      <main className="flex-1">
-        adfasfas
+      <main className="flex-1 m-4">
+        <TabDemo></TabDemo>
       </main>
+      </SidebarProvider>
+
     </div>
   )
 }

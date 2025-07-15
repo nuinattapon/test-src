@@ -85,7 +85,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${oracleSans.className} ${geistMono.variable} antialiased dark`}
+        className={`${oracleSans.className} ${geistMono.variable} antialiased`}
       >
         {/* <Header /> */}
         <main className="flex-1">

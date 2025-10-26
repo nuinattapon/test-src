@@ -10,7 +10,7 @@ import {
   SidebarMenuButton,
 } from "@/components/ui/sidebar"
 
-import { Cpu, Crown, Diamond, MemoryStick, HardDrive } from "lucide-react"
+import { Cpu, MemoryStick, HardDrive, Crown, Diamond,Gem  } from "lucide-react"
 
 import TabDemo from "@/components/tab-demo"
 import { AppSidebarClient } from "@/app/_AppSidebarClient"
@@ -43,13 +43,13 @@ export default function Home() {
               <SidebarMenu>
                 <SidebarMenuItem>
                   <SidebarMenuButton>
-                    <Cpu></Cpu> Processor
+                    <Gem></Gem> Gem
                   </SidebarMenuButton>
                   <SidebarMenuButton>
-                    <MemoryStick></MemoryStick> Memory
+                    <Crown></Crown> Crown
                   </SidebarMenuButton>
                   <SidebarMenuButton>
-                    <HardDrive></HardDrive> Storage
+                    <Diamond></Diamond> Diamond
                   </SidebarMenuButton>
                 </SidebarMenuItem>
               </SidebarMenu>
